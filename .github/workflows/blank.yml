@@ -1,0 +1,13 @@
+project:
+  name: complete-shield-fixes
+  version: 1.0.0
+  description: "Forge mod that fixes shield-related issues in Minecraft 1.20.1"
+  resources:
+    - config/complete-shield-fixes.yaml
+  build:
+    type: jar
+    target: target/complete-shield-fixes-1.0.0.jar
+    includes:
+      - "**/*.java"
+      - "**/*.yaml"
+      - "**/*.txt"
